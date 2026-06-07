@@ -1,0 +1,8 @@
+node_modules/
+qa/node_modules/
+qa/package-lock.json
+mobile-390.png
+qa/mobile-390.png
+.DS_Store
+.vercel/
+transcript.json
